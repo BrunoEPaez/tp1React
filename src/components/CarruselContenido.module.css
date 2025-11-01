@@ -1,0 +1,18 @@
+.carruselSection {
+  padding: 20px;
+  color: white;
+}
+
+.carruselList {
+  display: flex; /* Muestra los elementos en una línea */
+  flex-wrap: nowrap; /* Evita que salten de línea */
+  overflow-x: auto; /* Permite scroll horizontal (como un carrusel) */
+  padding-bottom: 20px; /* Espacio para el scrollbar */
+}
+/* Estilo para los títulos de la sección */
+.carruselSection h2 {
+  margin-left: 10px;
+  margin-bottom: 15px;
+  font-size: 1.5em;
+  color: #fff;
+} 

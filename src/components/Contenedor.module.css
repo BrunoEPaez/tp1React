@@ -1,0 +1,13 @@
+.contenedor {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto; /* Centra el contenedor en la página */
+  padding: 20px 0;
+}
+.contenedorTitulo {
+    color: #fff;
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    border-left: 5px solid #e50914; /* Detalle de diseño */
+    padding-left: 10px;
+} 
