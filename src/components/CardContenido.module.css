@@ -1,0 +1,73 @@
+.card {
+  width: 250px; /* Ancho fijo para el estilo Netflix */
+  height: 200px;
+  background-color: #181818; /* Gris muy oscuro */
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 10px;
+  transition: transform 0.3s ease-in-out; /* Animación al pasar el ratón */
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.08); 
+  box-shadow: 0 0 20px rgba(229, 9, 20, 0.6); /* Sombra roja sutil */
+}
+
+
+.categoryBadge {
+  background-color: #e50914; /* Color rojo tipo streaming */
+  color: white;
+  padding: 4px 8px;
+  border-radius: 2px;
+  font-size: 0.75em;
+  font-weight: bold;
+}
+
+.info {
+  padding: 10px;
+  color: white;
+}
+
+.title {
+  font-size: 1.1em;
+  margin: 0 0 5px 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis; /* Puntos suspensivos si el título es largo */
+}
+
+.duration {
+  font-size: 0.85em;
+  color: #aaa;
+  margin: 0;
+} 
+/* 🆕 NUEVO ESTILO: .thumbnailContainer para usar la imagen del póster */
+.thumbnailContainer {
+    height: 70%; /* Aumentamos la altura para la imagen */
+    /* Estas tres líneas son cruciales para que la imagen se vea bien: */
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+}
+
+/* 3. ¡Añade el botón de Play al pasar el ratón! (Solo CSS) */
+.thumbnailPlaceholder::after {
+    content: '▶'; /* Simula un ícono de play */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0); /* Inicialmente invisible y pequeño */
+    font-size: 3em;
+    color: rgba(255, 255, 255, 0.9);
+    transition: transform 0.3s;
+    pointer-events: none; /* Asegura que el clic pase a la tarjeta */
+}
+
+/* 4. Muestra el botón de Play solo en hover */
+.card:hover .thumbnailPlaceholder::after {
+    transform: translate(-50%, -50%) scale(1); /* Se agranda al hacer hover */
+}

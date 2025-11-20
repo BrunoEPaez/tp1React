@@ -1,0 +1,42 @@
+.carruselSection {
+  padding: 20px;
+  color: white;
+}
+
+.carruselList {
+  display: flex; /* Muestra los elementos en una línea */
+  flex-wrap: nowrap; /* Evita que salten de línea */
+  overflow-x: auto; /* Permite scroll horizontal (como un carrusel) */
+  padding-bottom: 20px; /* Espacio para el scrollbar */
+}
+/* Estilo para los títulos de la sección */
+.carruselSection h2 {
+  margin-left: 10px;
+  margin-bottom: 15px;
+  font-size: 1.5em;
+  color: #fff;
+} 
+/* Estilos para los mensajes de estado */
+.mensajeEstado {
+    color: #646cff; /* Azul para loading */
+    font-size: 1.2em;
+    padding: 20px 10px;
+    text-align: center;
+}
+
+.mensajeError {
+    color: #e50914; /* Rojo tipo Netflix para error */
+    font-size: 1.2em;
+    padding: 20px 10px;
+    text-align: center;
+    border: 1px solid #e50914;
+    background-color: #220000;
+    margin: 10px;
+}
+
+.mensajeVacio {
+    color: #aaa; /* Gris para vacío */
+    font-size: 1.2em;
+    padding: 20px 10px;
+    text-align: center;
+}

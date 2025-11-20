@@ -1,0 +1,17 @@
+# Directorio de dependencias de Node
+/node_modules
+
+# Directorio de compilación de Vite
+/dist
+
+# Archivos de logs de npm
+npm-debug.log*
+.npm
+
+# Variables de entorno y secretos
+.env
+.env.local
+
+# Archivos de editor (VS Code, etc.)
+.vscode/
+.DS_Store
